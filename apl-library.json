@@ -1,0 +1,20 @@
+{
+  "name": "tqdm",
+  "package": "tqdm",
+  "version": "1.0.0",
+  "title": "مكتبة tqdm — أشرطة التقدم للغة APL",
+  "description": "أشرطة التقدم. كلمات عربية للغة APL تلف حزمة tqdm.",
+  "entry": "tqdm_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tqdm"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tqdm"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tqdm"
+}
